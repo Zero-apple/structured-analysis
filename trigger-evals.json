@@ -1,0 +1,82 @@
+[
+  {
+    "query": "帮我分析一下这个需求是否完整：我们想做一个智能客服质检功能，能自动发现坐席回复中的风险，但产品经理现在只写了‘支持自动质检并生成报告’。你先不要直接写方案，帮我拆一下缺口。",
+    "should_trigger": true
+  },
+  {
+    "query": "这个业务问题应该怎么拆解？最近首登到首申转化下滑了，但渠道、页面、授信策略可能都有影响，我想知道应该用哪些框架分析。",
+    "should_trigger": true
+  },
+  {
+    "query": "我们现在有 A/B 两个方案：A 是先做规则引擎，B 是先接大模型做半自动分析。帮我做决策比较，最好列出不同分析路径。",
+    "should_trigger": true
+  },
+  {
+    "query": "I need to diagnose why our onboarding funnel dropped after the last release. Please separate facts, assumptions, and what evidence we need before recommending fixes.",
+    "should_trigger": true
+  },
+  {
+    "query": "帮我把这个想法变成一个更完整的需求：给运营一个页面，可以看到重点客户分层和策略建议。先分析目标、用户、边界和验收标准。",
+    "should_trigger": true
+  },
+  {
+    "query": "这个策略是否合理：对沉默用户提高额度来促复借。请从经营、风控、用户行为几个角度给我多套分析组合。",
+    "should_trigger": true
+  },
+  {
+    "query": "Can you help me think through the tradeoffs of centralizing all metrics definitions into one service versus letting each team maintain their own definitions?",
+    "should_trigger": true
+  },
+  {
+    "query": "帮我看看这段方案里有哪些隐含假设、逻辑矛盾和证据缺口，不要迎合我，直接指出问题。",
+    "should_trigger": true
+  },
+  {
+    "query": "我们要做一个安全风险评估流程，但现在只有几个零散要求。请先帮我选择分析框架，再展开。",
+    "should_trigger": true
+  },
+  {
+    "query": "老板让我明天汇报‘AI Agent 如何提升经营分析效率’，我需要先把问题结构化，不要直接写PPT，先给我几个可选分析框架。",
+    "should_trigger": true
+  },
+  {
+    "query": "把这句话翻译成英文：我们需要提升用户体验。",
+    "should_trigger": false
+  },
+  {
+    "query": "解释一下 MECE 是什么意思，给一个简单例子就行。",
+    "should_trigger": false
+  },
+  {
+    "query": "请格式化这段 JSON：{\"a\":1,\"b\":2}",
+    "should_trigger": false
+  },
+  {
+    "query": "帮我润色这段周报，让它更正式一点，不需要改变结构。",
+    "should_trigger": false
+  },
+  {
+    "query": "读一下这个 README，告诉我怎么启动项目。",
+    "should_trigger": false
+  },
+  {
+    "query": "在 src/app.ts 里把变量 userName 改成 username。",
+    "should_trigger": false
+  },
+  {
+    "query": "什么是 PDCA？用两句话解释。",
+    "should_trigger": false
+  },
+  {
+    "query": "列出 10 个常见心智模型的名字，不要展开。",
+    "should_trigger": false
+  },
+  {
+    "query": "帮我总结这篇文章的核心观点，保持客观。",
+    "should_trigger": false
+  },
+  {
+    "query": "运行一下测试看看有没有失败。",
+    "should_trigger": false
+  }
+]
